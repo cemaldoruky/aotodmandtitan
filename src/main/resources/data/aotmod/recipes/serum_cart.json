@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  G",
+    " C ",
+    "B  "
+  ],
+  "key": {
+    "G": { "item": "minecraft:glass_pane" },
+    "C": { "item": "minecraft:chest" },
+    "B": { "item": "minecraft:blaze_powder" }
+  },
+  "result": {
+    "item": "aotmod:serum_cart",
+    "count": 1
+  }
+}

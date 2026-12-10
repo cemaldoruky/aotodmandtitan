@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["C C", "ILI", "G G"],
+  "key": {
+    "C": { "item": "minecraft:chain" },
+    "I": { "item": "minecraft:iron_ingot" },
+    "L": { "item": "minecraft:leather" },
+    "G": { "item": "aotmod:gas_canister" }
+  },
+  "result": { "item": "aotmod:odm_gear", "count": 1 }
+}

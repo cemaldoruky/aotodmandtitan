@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  G",
+    " C ",
+    "B  "
+  ],
+  "key": {
+    "G": { "item": "minecraft:glass_pane" },
+    "C": { "item": "minecraft:tnt" },
+    "B": { "item": "minecraft:blaze_powder" }
+  },
+  "result": {
+    "item": "aotmod:serum_colossal",
+    "count": 1
+  }
+}

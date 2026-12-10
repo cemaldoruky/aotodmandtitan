@@ -1,0 +1,20 @@
+{
+  "item.aotmod.odm_gear": "ODM Gear (Manevra Teçhizatı)",
+  "item.aotmod.ultrahard_blade": "Ultra Sert Çelik Bıçak",
+  "item.aotmod.gas_canister": "Basınçlı Gaz Tüpü",
+  "item.aotmod.war_hammer_weapon": "Savaş Çekici (Kristal)",
+  "item.aotmod.serum_attack": "Titan Serumu: Saldırı Devi (Attack)",
+  "item.aotmod.serum_colossal": "Titan Serumu: Devasa Dev (Colossal)",
+  "item.aotmod.serum_armored": "Titan Serumu: Zırhlı Dev (Armored)",
+  "item.aotmod.serum_female": "Titan Serumu: Dişi Dev (Female)",
+  "item.aotmod.serum_war_hammer": "Titan Serumu: Savaş Çekici Devi (War Hammer)",
+  "item.aotmod.serum_beast": "Titan Serumu: Canavar Dev (Beast)",
+  "item.aotmod.serum_jaw": "Titan Serumu: Çene Devi (Jaw)",
+  "item.aotmod.serum_cart": "Titan Serumu: Taşıyıcı Dev (Cart)",
+  "item.aotmod.serum_founding": "Titan Serumu: Kurucu Dev (Founding)",
+  "key.categories.aotmod": "Attack on Titan Modu",
+  "key.aotmod.left_hook": "ODM Sol Kanca (Q)",
+  "key.aotmod.right_hook": "ODM Sağ Kanca (E)",
+  "key.aotmod.titan_ability": "Titan Özel Yeteneği",
+  "key.aotmod.revert_human": "İnsan Formuna Dön"
+}

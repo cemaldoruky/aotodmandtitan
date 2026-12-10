@@ -1,0 +1,20 @@
+{
+  "item.aotmod.odm_gear": "ODM Gear",
+  "item.aotmod.ultrahard_blade": "Ultrahard Steel Blade",
+  "item.aotmod.gas_canister": "Gas Canister",
+  "item.aotmod.war_hammer_weapon": "Crystal War Hammer",
+  "item.aotmod.serum_attack": "Titan Serum: Attack Titan",
+  "item.aotmod.serum_colossal": "Titan Serum: Colossal Titan",
+  "item.aotmod.serum_armored": "Titan Serum: Armored Titan",
+  "item.aotmod.serum_female": "Titan Serum: Female Titan",
+  "item.aotmod.serum_war_hammer": "Titan Serum: War Hammer Titan",
+  "item.aotmod.serum_beast": "Titan Serum: Beast Titan",
+  "item.aotmod.serum_jaw": "Titan Serum: Jaw Titan",
+  "item.aotmod.serum_cart": "Titan Serum: Cart Titan",
+  "item.aotmod.serum_founding": "Titan Serum: Founding Titan",
+  "key.categories.aotmod": "Attack on Titan Mod",
+  "key.aotmod.left_hook": "ODM Left Hook",
+  "key.aotmod.right_hook": "ODM Right Hook",
+  "key.aotmod.titan_ability": "Titan Special Ability",
+  "key.aotmod.revert_human": "Revert to Human"
+}

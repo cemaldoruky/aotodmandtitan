@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "aotmod",
+  "version": "${version}",
+  "name": "Attack on Titan: ODM & 9 Titans",
+  "description": "Cift kancali (Q/E) ODM Gear ve 9 Titan donusum mekanikleri.",
+  "authors": ["Doruk"],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.doruk.aotmod.AotMod"
+    ],
+    "client": [
+      "com.doruk.aotmod.AotModClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
